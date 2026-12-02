@@ -1,0 +1,6 @@
+/OLateral
+*.exe
+*.test
+*.out
+dist/
+build/
